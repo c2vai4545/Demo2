@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mecánica Rivera – Taller Integral Automotriz</title>
+
+  <!-- === Google Fonts: Montserrat === -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- === Font Awesome 6 === -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- === Estilos === -->
+  <link rel="stylesheet" href="assets/styles/style.css">
+</head>
+<body>
+
+  <!-- ============================================
+       NAVBAR STICKY
+       ============================================ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#inicio" class="nav-logo">MR</a>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#quienes-somos">Quiénes somos</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#trabajos">Trabajos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir o cerrar menú">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ============================================
+         SECCIÓN #INICIO — HERO SLIDER
+         Los slides se generan con JS desde companyData
+         ============================================ -->
+    <section id="inicio" class="hero">
+      <div class="slider" id="hero-slider">
+        <!-- Los slides se inyectan desde script.js -->
+      </div>
+      <button class="slider-arrow prev" aria-label="Slide anterior">&#8249;</button>
+      <button class="slider-arrow next" aria-label="Slide siguiente">&#8250;</button>
+      <div class="slider-dots" id="slider-dots"></div>
+    </section>
+
+    <!-- ============================================
+         SECCIÓN #QUIENES-SOMOS — TIMELINE
+         ============================================ -->
+    <section id="quienes-somos" class="section">
+      <div class="container">
+        <h2 class="section-title">Quiénes somos</h2>
+
+        <div class="timeline">
+          <!-- Hito 2008 -->
+          <div class="timeline-item">
+            <div class="timeline-marker">
+              <span class="timeline-year">2008</span>
+            </div>
+            <div class="timeline-content">
+              <h3>Fundación</h3>
+              <p>Nacimos como un pequeño taller de barrio con una filosofía simple: trabajo honesto, repuestos de calidad y trato directo con el cliente.</p>
+            </div>
+          </div>
+
+          <!-- Hito 2015 -->
+          <div class="timeline-item">
+            <div class="timeline-marker">
+              <span class="timeline-year">2015</span>
+            </div>
+            <div class="timeline-content">
+              <h3>Expansión y tecnología</h3>
+              <p>Incorporamos scanner computarizado, banco de pruebas y elevadores de última generación. Ampliamos el equipo con dos técnicos especializados en cajas automáticas y electrónica.</p>
+            </div>
+          </div>
+
+          <!-- Hito Actualidad -->
+          <div class="timeline-item">
+            <div class="timeline-marker">
+              <span class="timeline-year">Hoy</span>
+            </div>
+            <div class="timeline-content">
+              <h3>Actualidad</h3>
+              <p>Hoy somos un taller integral de referencia en la zona. Atendemos todas las marcas, trabajamos con aseguradoras y ofrecemos garantía por escrito en todos nuestros servicios.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Placeholder imagen del equipo -->
+        <div class="team-placeholder">
+          <i class="fas fa-users"></i>
+          <span>Nuestro equipo</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         SECCIÓN #SERVICIOS — GRID DE TARJETAS
+         ============================================ -->
+    <section id="servicios" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Servicios</h2>
+
+        <div class="services-grid">
+          <!-- Tarjeta 1 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-wrench"></i>
+            </div>
+            <h3>Mecánica general</h3>
+            <p>Service oficial, cambio de filtros y aceite, revisión de puntos de seguridad. Seguimos las especificaciones del fabricante.</p>
+          </div>
+
+          <!-- Tarjeta 2 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-laptop-code"></i>
+            </div>
+            <h3>Diagnóstico computarizado</h3>
+            <p>Escaneo de centralita electrónica. Identificamos fallas en motor, transmisión, ABS, airbag y más.</p>
+          </div>
+
+          <!-- Tarjeta 3 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-car-side"></i>
+            </div>
+            <h3>Frenos y suspensión</h3>
+            <p>Reemplazo de pastillas, discos, amortiguadores. Prueba de frenómetro incluida.</p>
+          </div>
+
+          <!-- Tarjeta 4 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-cogs"></i>
+            </div>
+            <h3>Cajas automáticas</h3>
+            <p>Diagnóstico, mantenimiento y reparación. Único taller en la zona con técnico especializado.</p>
+          </div>
+        </div>
+
+        <!-- Banner de descuento para flotas -->
+        <div class="services-banner">
+          <i class="fas fa-truck"></i>
+          <p>¿Sos taxista, remisero o tenés flota de vehículos? <strong>Descuentos especiales y prioridad en turnos.</strong> Consultanos.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         SECCIÓN #TRABAJOS — CARRUSEL DE CARDS
+         ============================================ -->
+    <section id="trabajos" class="section">
+      <div class="container">
+        <h2 class="section-title">Trabajos reales, resultados comprobables.</h2>
+
+        <div class="carousel-wrapper">
+          <div class="carousel-track" id="carousel-track">
+
+            <!-- Card 1 -->
+            <div class="carousel-card">
+              <div class="card-img">
+                <img src="assets/img/ToyotaCorolla2019.png" alt="Toyota Corolla 2019">
+              </div>
+              <div class="card-body">
+                <h3>Cambio de distribución completo – Toyota Corolla 2019</h3>
+                <p>Reemplazo de correa, bomba de agua y tensores. Control de sincronización con herramienta original.</p>
+                <span class="card-badge garantizado">Garantizado</span>
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="carousel-card">
+              <div class="card-img">
+                <img src="assets/img/VWVento.png" alt="Volkswagen Vento">
+              </div>
+              <div class="card-body">
+                <h3>Reparación de caja automática – Volkswagen Vento</h3>
+                <p>Falla en paso de marchas. Desarme completo, reemplazo de kit de discos y reprogramación.</p>
+                <span class="card-badge original">Repuesto original</span>
+              </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="carousel-card">
+              <div class="card-img">
+                <img src="assets/img/ChevroletCruze.png" alt="Chevrolet Cruze">
+              </div>
+              <div class="card-body">
+                <h3>Service oficial + escaneo – Chevrolet Cruze</h3>
+                <p>Cambio de aceite, filtros, líquido de frenos y diagnosis electrónica completa.</p>
+                <span class="card-badge garantizado">Garantizado</span>
+              </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="carousel-card">
+              <div class="card-img">
+                <img src="assets/img/FordFocus.png" alt="Ford Focus">
+              </div>
+              <div class="card-body">
+                <h3>Chapa y pintura – Ford Focus</h3>
+                <p>Choque trasero. Reparación estructural, reemplazo de óptica y pintura en horno.</p>
+                <span class="card-badge garantizado">Garantizado</span>
+              </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="carousel-card">
+              <div class="card-img">
+                <img src="assets/img/FiatPulse.png" alt="Fiat Pulse">
+              </div>
+              <div class="card-body">
+                <h3>Falla eléctrica intermitente – Fiat Pulse</h3>
+                <p>Se apagaba en marcha. Rastreo con osciloscopio, reparación de arnés y reprogramación.</p>
+                <span class="card-badge original">Repuesto original</span>
+              </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="carousel-card">
+              <div class="card-img">
+                <img src="assets/img/Peugeot207.png" alt="Peugeot 207">
+              </div>
+              <div class="card-body">
+                <h3>Rectificación de motor – Peugeot 207</h3>
+                <p>Recalentamiento severo. Desarme, rectificación de tapa, cambio de junta y prueba de compresión.</p>
+                <span class="card-badge garantizado">Garantizado</span>
+              </div>
+            </div>
+
+          </div>
+
+          <button class="carousel-arrow prev" aria-label="Anterior">&#8249;</button>
+          <button class="carousel-arrow next" aria-label="Siguiente">&#8250;</button>
+          <div class="carousel-dots" id="carousel-dots"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         SECCIÓN #CONTACTO — FORMULARIO + MAPA + BADGES
+         ============================================ -->
+    <section id="contacto" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">¿Tu auto necesita diagnóstico? Dejanos tus datos.</h2>
+        <p class="contact-subtitle">Completá el formulario, contanos qué le pasa a tu vehículo y te respondemos con un presupuesto sin cargo en menos de 24 horas.</p>
+
+        <div class="contact-grid">
+
+          <!-- Columna izquierda: formulario -->
+          <div>
+            <form id="contact-form" class="contact-form">
+              <input type="text" name="nombre" placeholder="Nombre" required>
+              <input type="tel" name="telefono" placeholder="Teléfono" required>
+              <input type="text" name="vehiculo" placeholder="Marca y modelo del vehículo" required>
+              <select name="servicio" required>
+                <option value="" disabled selected>¿Qué servicio te interesa?</option>
+                <option value="mecanica">Mecánica general</option>
+                <option value="diagnostico">Diagnóstico</option>
+                <option value="frenos">Frenos y suspensión</option>
+                <option value="caja">Caja automática</option>
+                <option value="chapa">Chapa y pintura</option>
+                <option value="otro">Otro</option>
+              </select>
+              <button type="submit" class="btn-submit">Quiero mi presupuesto sin cargo</button>
+            </form>
+
+            <!-- Mensaje de confirmación (oculto inicialmente) -->
+            <div id="form-success" class="form-success hidden">
+              <i class="fas fa-check-circle"></i>
+              <p>¡Gracias por contactarnos! Te responderemos a la brevedad con un presupuesto sin cargo.</p>
+            </div>
+          </div>
+
+          <!-- Columna derecha: mapa y datos -->
+          <div class="contact-info">
+            <div class="map-container">
+              <iframe
+                src="https://maps.google.com/maps?q=Av.%20General%20Rivera%203456%2C%20Montevideo&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                width="100%"
+                height="300"
+                style="border: 0;"
+                allowfullscreen=""
+                loading="lazy"
+                title="Ubicación del taller">
+              </iframe>
+            </div>
+            <div class="contact-details">
+              <p><i class="fas fa-map-marker-alt"></i> <span id="company-address"></span></p>
+              <p><i class="fas fa-phone"></i> <a href="" id="company-phone-link"></a></p>
+              <p><i class="fas fa-envelope"></i> <a href="" id="company-email-link"></a></p>
+              <p class="hours"><i class="far fa-clock"></i> <span id="company-hours"></span></p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Badges de confianza -->
+        <div class="trust-badges">
+          <div class="badge">
+            <i class="fas fa-file-signature"></i>
+            <span>Garantía por escrito en todos los trabajos</span>
+          </div>
+          <div class="badge">
+            <i class="fas fa-check-double"></i>
+            <span>Repuestos originales y alternativos de primera calidad</span>
+          </div>
+          <div class="badge">
+            <i class="fas fa-microchip"></i>
+            <span>Scanner computarizado sin costo adicional</span>
+          </div>
+          <div class="badge">
+            <i class="fas fa-handshake"></i>
+            <span>Atención personalizada, sin intermediarios</span>
+          </div>
+          <div class="badge">
+            <i class="fas fa-credit-card"></i>
+            <span>Aceptamos débito, crédito y MercadoPago</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <p id="footer-text"></p>
+    </div>
+  </footer>
+
+  <!-- ============================================
+       WHATSAPP FLOTANTE
+       ============================================ -->
+  <a href="#" id="whatsapp-btn" class="whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- === Script === -->
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
